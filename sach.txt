@@ -1,0 +1,13 @@
+MaSach;TenSach;TacGia;NhaXB;NamXB;GiaBia;Tong;DangMuon
+S001;Cau truc du lieu va giai thuat;Nguyen Van C;NXB Giao Duc;2022;95000;3;1
+S002;Lap trinh C++ co ban;Tran Van D;NXB Tre;2023;120000;2;1
+S003;Giai thuat nang cao;Pham Thi E;NXB Khoa Hoc;2021;150000;1;0
+S004;Lap trinh Java;Hoang Minh;NXB Cong Nghe;2022;135000;4;2
+S005;Nhap mon tri tue nhan tao;Le Hong Ha;NXB Giao Duc;2023;160000;3;1
+S006;Cau truc may tinh;Do Quang Huy;NXB KHTN;2021;98000;2;0
+S007;He dieu hanh;Nguyen Tuan Kiet;NXB CNTT;2020;110000;2;1
+S008;Mang may tinh;Tran Duc Anh;NXB Giao Duc;2022;125000;2;1
+S009;Co so du lieu;Vu Thi Lan;NXB Tre;2023;145000;3;1
+S010;Lap trinh Web voi HTML CSS JS;Pham Quang Tien;NXB KHTN;2024;130000;2;0
+S011;Lap trinh Android;Ha Quang Minh;NXB Cong Nghe;2023;155000;1;1
+S012;Phan tich va thiet ke he thong;Nguyen Duc Long;NXB CNTT;2024;140000;2;0

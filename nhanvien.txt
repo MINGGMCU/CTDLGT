@@ -1,0 +1,13 @@
+MaNV;HoTen;ChucVu;Email;SDT
+NV01;Nguyen Thi Ha;Thu thu;ha@hou.edu.vn;0987001001
+NV02;Tran Van Nam;Thu thu;nam@hou.edu.vn;0987001002
+NV03;Le Thi Hoa;Quan ly kho;hoa@hou.edu.vn;0987001003
+NV04;Pham Van Kien;Thu thu;kien@hou.edu.vn;0987001004
+NV05;Nguyen Thi Bich;Thu thu;btb@hou.edu.vn;0987001005
+NV06;Do Manh Hung;Quan ly muon tra;hung@hou.edu.vn;0987001006
+NV07;Hoang Van Son;Thu thu;son@hou.edu.vn;0987001007
+NV08;Vu Thi Lan;Quan ly kho;lan@hou.edu.vn;0987001008
+NV09;Nguyen Thanh Tung;Thu thu;tung@hou.edu.vn;0987001009
+NV10;Phan Thi Mai;Quan ly muon tra;mai@hou.edu.vn;0987001010
+NV11;Dang Quang Anh;Thu thu;anha@hou.edu.vn;0987001011
+NV12;Le Thi Huong;Thu thu;huong@hou.edu.vn;0987001012
